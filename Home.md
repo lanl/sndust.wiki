@@ -11,7 +11,7 @@ Git is a powerful tool for collaborative development. Every project has it's own
 * `branch` indicates that the code history is being split. A `branch` allows developers to work on different parts of the code without needing to continually sync changes that are unrelated.
 * `master` is the root branch of a repository. It will generally be the most stable version of the code, and care should be taken not to make changes to `master` without thorough testing.
 * `commits` are signposts indicating how development has progressed. Every `commit` for a repository is identified with a hash string (unique id) and includes a message about what has been done to the code since the last `commit`. `commits` also allow for rollbacks to previous `commits`, so that changes that have unanticipated effects can be debugged without interrupting other development.
-* A `merge` will bring two `branches` into a consistent state. Any two branches can `merge, but this is most useful for keeping your development `branch` up-to-date with `master`, and for incorporating your development `branch` into `master`.
+* A `merge` will bring two `branches` into a consistent state. Any two branches can `merge`, but this is most useful for keeping your development `branch` up-to-date with `master`, and for incorporating your development `branch` into `master`.
 
 ### Simple outline
 
